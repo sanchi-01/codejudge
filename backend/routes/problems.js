@@ -77,12 +77,14 @@ router.get("/me", async (req, res) => {
     const token = req.headers.authorization;
     const decoded = jwt.verify(token, "secret123");
 
-     const user = await User.findById(decoded.id)
-      .populate("solvedProblems", "title difficulty") 
-      .select("-password");
+    //  const user = await User.findById(decoded.id)
+    //   .populate("solvedProblems", "title difficulty") 
+    //   .select("-password");
 
     // const user = await User.findById(decoded.id).select("-password");
-
+  const user = await User.findById(decoded.id)
+  .populate('solvedProblems')
+  .select('-password');
     res.json(user);
 
   } catch {

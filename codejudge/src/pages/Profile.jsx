@@ -245,9 +245,9 @@ export default function Profile({ darkMode, setDarkMode }) {
               <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
                 <ProgressRing pct={overallPct} color="#22c55e" label={`${overallPct}%`} sublabel="overall" />
                 <div style={{ flex: 1 }}>
-                  <DiffBar name="Easy"   count={diff.Easy}   max={Math.max(diff.Easy, 1)}   color="#22c55e" dark={darkMode} />
-                  <DiffBar name="Medium" count={diff.Medium} max={Math.max(diff.Medium, 1)} color="#eab308" dark={darkMode} />
-                  <DiffBar name="Hard"   count={diff.Hard}   max={Math.max(diff.Hard, 1)}   color="#ef4444" dark={darkMode} />
+<DiffBar name="Easy"   count={diff.Easy}   max={23} color="#22c55e" dark={darkMode} />
+<DiffBar name="Medium" count={diff.Medium} max={15} color="#eab308" dark={darkMode} />
+<DiffBar name="Hard"   count={diff.Hard}   max={7}  color="#ef4444" dark={darkMode} />
                 </div>
               </div>
               <div style={{ marginTop: 14, paddingTop: 12, borderTop: `1px solid ${t.border}`, fontSize: 11, color: t.faint, fontFamily: "'Space Mono',monospace" }}>

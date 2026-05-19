@@ -5,11 +5,10 @@ const userSchema = new mongoose.Schema({
   email: String,
   password: String,
 
-  //  ADD THIS
-  solvedProblems: {
-    type: [String], // problem IDs
-    default: []
-  }
+  solvedProblems: [{
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "Problem"   
+  }]
 });
 
 module.exports = mongoose.model("User", userSchema);
