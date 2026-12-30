@@ -27,6 +27,11 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+body:not(.dark) [title="0 submissions"] {
+  background: #e9edf0 !important;
+  border-color: #dce2e6 !important;
+}
 /* :root {
   --bg: #f5f7fb;
   --card: #ffffff;
